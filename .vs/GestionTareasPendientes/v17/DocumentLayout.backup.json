@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2642330-98DC-4C57-8CF6-D8298A077A71}|GestionTareasPendientes.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 1\\tarea_semana_1\\gestiontareaspendientes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2642330-98DC-4C57-8CF6-D8298A077A71}|GestionTareasPendientes.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2642330-98DC-4C57-8CF6-D8298A077A71}|GestionTareasPendientes.csproj|C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\clases\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2642330-98DC-4C57-8CF6-D8298A077A71}|GestionTareasPendientes.csproj|solutionrelative:clases\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2642330-98DC-4C57-8CF6-D8298A077A71}|GestionTareasPendientes.csproj|c:\\users\\usuario\\source\\repos\\clase poo ii\\semana 1\\tarea_semana_1\\gestiontareaspendientes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2642330-98DC-4C57-8CF6-D8298A077A71}|GestionTareasPendientes.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T15:35:39.617Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T23:10:56.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\Clases\\Tarea.cs",
+              "RelativeDocumentMoniker": "Clases\\Tarea.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\Clase POO II\\Semana 1\\Tarea_semana_1\\GestionTareasPendientes\\Clases\\Tarea.cs",
+              "RelativeToolTip": "Clases\\Tarea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:08:43.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
